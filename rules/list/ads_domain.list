@@ -125,6 +125,7 @@
 +.131r3lknzg.com
 +.136ckqmwc.com
 +.13afemc28.com
++.1500020991.vodplayer.wxamedia.com
 +.151xrobgqz.com
 +.15mxfnk6sw.com
 +.163ns.com
@@ -455,6 +456,7 @@
 +.4z50jczq2.com
 +.4zm6p17ppr.com
 +.50m.gkcyc.com
++.51.la
 +.51015kidpl.shop
 +.511a.cn
 +.51240.com
@@ -958,16 +960,14 @@
 +.active.sangfor.com
 +.activity.browser.intl.miui.com
 +.ad-1258444056.cos.accelerate.myqcloud.com
-+.ad-api.4pyun.com
 +.ad-api.cnblogs.com
-+.ad-cdn.qingting.fm
 +.ad-cdn.qtfm.cn
-+.ad-cmp.hismarttv.com
 +.ad-collect.hzyoka.com
 +.ad-download.hismarttv.com
 +.ad-drs-ipv6.52qumao.com
 +.ad-drs.52qumao.com
 +.ad-feedback.youku.com
++.ad-files.4pyun.com
 +.ad-host-backup-america.oss-us-west-1.aliyuncs.com
 +.ad-host-backup-asia.oss-ap-southeast-1.aliyuncs.com
 +.ad-host-backup-europe.oss-eu-central-1.aliyuncs.com
@@ -1006,7 +1006,6 @@
 +.ad.c4.ximalaya.com
 +.ad.caiyunapp.com
 +.ad.ccement.com
-+.ad.cctv.com
 +.ad.cdnjm.cn
 +.ad.chuandong.com
 +.ad.cj.sina.cn
@@ -1015,6 +1014,7 @@
 +.ad.dev.360.cn
 +.ad.didi-food.com
 +.ad.docer.wps.cn
++.ad.duoduo.link
 +.ad.etnetchina.cn
 +.ad.fanxingnet.cn
 +.ad.fx168api.com
@@ -1064,6 +1064,7 @@
 +.ad.richmob.cn
 +.ad.seeyouyima.com
 +.ad.shobo.cn
++.ad.shunchangzhixing.com
 +.ad.sina.com.cn
 +.ad.snappea.com
 +.ad.southcn.com
@@ -1072,7 +1073,6 @@
 +.ad.thsi.cn
 +.ad.toutiao.com
 +.ad.us.sinaimg.cn
-+.ad.v3mh.com
 +.ad.weibo.com
 +.ad.weplayer.cc
 +.ad.ximalaya.com
@@ -1094,9 +1094,9 @@
 +.adapi.yynetwk.com
 +.adash-c.m.taobao.com
 +.adash-c.ut.taobao.com
++.adash-emas.cn-hangzhou.aliyuncs.com
 +.adash.m.taobao.com
 +.adashbc.m.taobao.com
-+.adashbc.ut.taobao.com
 +.adashx.ut.alibaba.com
 +.adashx.ut.amap.com
 +.adashx.ut.ele.me
@@ -1114,13 +1114,14 @@
 +.adbehavior.wsa.ximalaya.com
 +.adbehavior.ximalaya.com
 +.adblock.sina.cn
-+.adbox.sina.com.cn
-+.adcdn.tencentmusic.com
 +.adcdn6.tencentmusic.com
++.adclick.tencentmusic.com
 +.adcome.cn
 +.adcs-ap.myappsget.com
 +.adcs-ue.myappsget.com
 +.adcs.myappsget.com
++.addata.jd.com
++.adexpo.tencentmusic.com
 +.adfilter.imtt.qq.com
 +.adfunlink.com
 +.adfuture.cn
@@ -1145,6 +1146,7 @@
 +.adlive.cn
 +.adlog.qingting.fm
 +.adlog.vivo.com
++.adlog.vivo.com.cn
 +.adm-smc-cn.heytapmobi.com
 +.adm.10jqka.com.cn
 +.adm.52swine.com
@@ -1155,6 +1157,7 @@
 +.adm.zookingsoft.com
 +.adm2.autoimg.cn
 +.adm3.autoimg.cn
++.admaster.com.cn
 +.admate.cn
 +.admgr.qingting.fm
 +.admin5.com
@@ -1173,7 +1176,6 @@
 +.adq.chinaso.com
 +.adquan.com
 +.adreal.cn
-+.adreq.vivo.com.cn
 +.adrs.sdo.com
 +.ads-acc.qqbrowser.qq.com
 +.ads-adnet-drcn.cloud.honor.com
@@ -1190,8 +1192,9 @@
 +.ads-i3.xhscdn.com
 +.ads-i4.xhscdn.com
 +.ads-i8.xhscdn.com
++.ads-img-al.xhscdn.com
 +.ads-img-al.xhscdn.com.w.cdngslb.com
-+.ads-img-qc.xhscdn.com
++.ads-img-bak.xhscdn.com
 +.ads-impression.papegames.com
 +.ads-leona-s1.xhscdn.com
 +.ads-monitoring.papegames.com
@@ -1203,10 +1206,9 @@
 +.ads-splash-v2.xhscdn.com
 +.ads-union.jd.com
 +.ads-v1.xhscdn.com
-+.ads-video-al.xhscdn.com
 +.ads-video-al.xhscdn.com.w.cdngslb.com
++.ads-video-qc.xhscdn.com
 +.ads-vp5-xhscdn.tliveapp.com
-+.ads-vp5.xhscdn.com
 +.ads.17track.net
 +.ads.95516.com
 +.ads.adagent.chacha.com
@@ -1218,18 +1220,17 @@
 +.ads.china.com
 +.ads.cloud.huawei.com
 +.ads.csdn.net
-+.ads.cup.com.cn
 +.ads.didiglobal.com
-+.ads.doit.com.cn
 +.ads.games.laohu.com
++.ads.google.cn
 +.ads.hellosota.com
 +.ads.honor.com
 +.ads.house365.com
 +.ads.huawei.com
-+.ads.icloseli.cn
 +.ads.icloseli.com
 +.ads.intergreat.com
 +.ads.inteyun.cn
++.ads.ishansong.com
 +.ads.jianchiapp.com
 +.ads.linkedin.cn
 +.ads.manguoguo.com
@@ -1239,7 +1240,6 @@
 +.ads.nubia.com
 +.ads.people.com.cn
 +.ads.rctiplus.com
-+.ads.service.kugou.com
 +.ads.sina.com
 +.ads.skktec.com
 +.ads.sohu.com
@@ -1249,20 +1249,19 @@
 +.ads.uutest.cn
 +.ads.welltalky.cn
 +.ads.zestlink.net
++.ads.zhinengxiyifang.cn
 +.ads.zhios.cn
-+.ads3-normal-hl.zijieapi.com
 +.ads3-normal-hl.zijieapi.com.queniurc.com
 +.ads3-normal-hl.zijieapi.com.w.cdngslb.com
++.ads3-normal-lf.zijieapi.com
 +.ads3-normal-lf.zijieapi.com.queniuiq.com
 +.ads3-normal-lf.zijieapi.com.w.cdngslb.com
-+.ads3-normal-lq.zijieapi.com
 +.ads3-normal-lq.zijieapi.com.queniuiq.com
 +.ads3-normal-lq.zijieapi.com.w.cdngslb.com
 +.ads3-normal-xh.zijieapi.com
 +.ads3-normal.zijieapi.com.queniusz.com
 +.ads360.cn
 +.ads5-normal-hj.zijieapi.com
-+.ads5-normal-hl.zijieapi.com
 +.ads5-normal-hl.zijieapi.com.c.dsa.cdnbuild.net
 +.ads5-normal-lf.zijieapi.com.c.dsa.cdnbuild.net
 +.ads5-normal-lq.zijieapi.com.c.dsa.cdnbuild.net
@@ -1275,13 +1274,13 @@
 +.adsapi.manhuaren.com
 +.adsapi.togothermany.cn
 +.adsc.wasu.tv
++.adscdn.baidu.com
 +.adscfg.togothermany.cn
 +.adscfg.uqualities.com
 +.adsclick.qq.com
 +.adsdk.yrweb.top
 +.adsdkapi.dxys.pro
 +.adse.test.ximalaya.com
-+.adse.wsa.ximalaya.com
 +.adse.ximalaya.com
 +.adserver.mtrust.cn
 +.adserver.webproxy.idc-lorien21swww.bltheluxurystorontor.mgmt.toronto.ups.com.cn
@@ -1289,12 +1288,15 @@
 +.adservice.aliexpress.com
 +.adservice.google.com
 +.adservice.kugou.com
++.adserviceretry.kugou.com
 +.adseye.com
++.adsfile.bssdlbig.kugou.com
 +.adsfile.qq.com
 +.adsfilebssdlbig.ali.kugou.com
 +.adsfileretry.service.kugou.com
 +.adsfs-in.oppomobile.com
-+.adsfs.heytapimage.com
++.adsfs-sdkconfig.heytapimage.com
++.adsfs.oppomobile.com
 +.adsgroup.qq.com
 +.adshare.toutiao.com
 +.adshmct.qq.com
@@ -1306,27 +1308,24 @@
 +.adslvfile.qq.com
 +.adslvseed.qq.com
 +.adsmart.konka.com
++.adsmartget.datads.cn
 +.adsmind.apdcdn.tc.qq.com
 +.adsmind.gdtimg.com.tcdn.qq.com
 +.adsmind.ugdtimg.com.tcdn.qq.com
 +.adsmogo.com
 +.adsoss.uqualities.com
-+.adsp.xunlei.com
 +.adsqqclick.qq.com
 +.adsrich.qq.com
 +.adsrv.kurogames.com
-+.adstat.izuiyou.com
 +.adstatic.zhihu.com
 +.adstatistics.av380.net
 +.adstats.tencentmusic.com
 +.adstextview.qq.com
 +.adstore-1252524079.file.myqcloud.com
-+.adstore-index-1252524079.file.myqcloud.com
 +.adsup.togothermany.cn
 +.adsview.qq.com
 +.adsview2.qq.com
 +.adtrack-intl.ucweb.com
-+.adtrack.quark.cn
 +.adtrack.uc.cn
 +.adtrack.ucweb.com
 +.adtrack.xiaojukeji.com
@@ -1353,6 +1352,7 @@
 +.advertpay-vip-ssl.xunlei.com
 +.advertpay.vip.xunlei.com
 +.adview.cn
++.adview.com
 +.advlion.com
 +.advmob.cn
 +.adwbs.ximalaya.com
@@ -1364,6 +1364,7 @@
 +.adx-dra-op-dbankcloud-com-dra.edge.dbankedge.cn
 +.adx-dra.op.dbankcloud.com
 +.adx-dra.op.hicloud.com
++.adx-drcn.op.dbankcloud.cn
 +.adx-dre.op.dbankcloud.com
 +.adx-dre.op.hicloud.com
 +.adx-drru.op.dbankcloud.com
@@ -1373,6 +1374,7 @@
 +.adx-id.ads.heytapmobi.com
 +.adx-in.ads.heytapmobi.com
 +.adx-op-sg.heytapmobile.com
++.adx-open-service.youku.com
 +.adx-sg.ads.heytapmobi.com
 +.adx-u-sg.heytapmobile.com
 +.adx.36kr.com
@@ -1384,6 +1386,7 @@
 +.adx.maplehaze.cn
 +.adx.xiaodutv.com
 +.adx.ys7.com
++.adxlog.vivo.com.cn
 +.adxmi.com
 +.adxstatic.vivo.com.cn
 +.adxvip.com
@@ -1468,9 +1471,9 @@
 +.an9ynwsct.com
 +.analy.qq.com
 +.analy.tuniu.cn
-+.analysis.chatglm.cn
 +.analysis.tratao.com
 +.analysis.watcha.cn
++.analysis.yozocloud.cn
 +.analysys.cn
 +.analytic.kenhub.cn
 +.analytics-api-01.smzdm.com
@@ -1541,7 +1544,6 @@
 +.analytics.zhihuiya.com
 +.analytics1.xdiarys.com
 +.analytics2.xdiarys.com
-+.analyze.lemurbrowser.com
 +.analyze.webruix.cn
 +.andmlb.kshwtj.com
 +.android.bugly.tencent.com
@@ -1571,7 +1573,6 @@
 +.api-access.pangolin-sdk-toutiao1.com.bytedns1.com
 +.api-access.pangolin-sdk-toutiao1.com.queniuiq.com
 +.api-access.pangolin-sdk-toutiao1.com.w.cdngslb.com
-+.api-access.pangolin-sdk-toutiao3.com
 +.api-access.pangolin-sdk-toutiao4.com
 +.api-ad-adapter-ff.wps.com
 +.api-ad-adapter-mb.wps.com
@@ -1635,12 +1636,14 @@
 +.api.g.micloud.xiaomi.net
 +.api.hdtv.letv.com
 +.api.hybrid.xiaomi.com
++.api.hzsanjiaomao.com
 +.api.immomo.com
-+.api.installer.xiaomi.com
 +.api.iplay.163.com
 +.api.itaoxiaoshuo.com
 +.api.ivymobile.com
++.api.jietuhb.com
 +.api.jr.mi.com
++.api.kingdata.ksyun.com
 +.api.kwaizt.com
 +.api.launcher.intl.miui.com
 +.api.mintbrs.intl.miui.com
@@ -1695,7 +1698,6 @@
 +.apm.volccdn.com
 +.apmcx60sm5.com
 +.apmplus.ap-southeast-1.volces.com
-+.apmplus.volces.com
 +.app-analysislog.sto.cn
 +.app-analytics-ru.huami.com
 +.app-analytics-services-att.com
@@ -1704,7 +1706,6 @@
 +.app-log-lab.immomo.com
 +.app-log-oversea.immomo.com
 +.app-log.dewu.com
-+.app-measurement.com
 +.app-monitor.ele.me
 +.app-monitor.spacecape.com
 +.app-posthog.bi-sage.site
@@ -1718,6 +1719,7 @@
 +.app.update.lenovo.com
 +.appadapi.ihuman.com
 +.appc.baidu.com
++.appcfg.v.qq.com
 +.appconf.heytapdownload.com
 +.appdriver.cn
 +.appgiftwall.oss-us-west-1.aliyuncs.com
@@ -1725,12 +1727,11 @@
 +.applk.cn
 +.applog-perf.uc.cn
 +.applog.camera360.com
-+.applog.lc.quark.cn
 +.applog.reader.qq.com
 +.applog.snssdk.com
++.applog.uc.cn
 +.applog.ucdns.uc.cn
 +.applog.yiche.com
-+.applog.zijieapi.com
 +.applogapi.autohome.com.cn
 +.applogios.uc.cn
 +.apppromoteapi.babybus.com
@@ -1809,6 +1810,7 @@
 +.attribuly.com
 +.au.ff.avast.sec.miui.com
 +.audid-api-sg.taobao.com
++.audid-api.taobao.com
 +.auth-em.hismarttv.com
 +.auth-eu.hismarttv.com
 +.auth-jp.hismarttv.com
@@ -1851,7 +1853,6 @@
 +.b.unjs.com
 +.b053d0h076.com
 +.b0ko1hd9pb.com
-+.b1-data.ads.heytapmobi.com
 +.b1.b2b168.com
 +.b1.b2b168.net
 +.b11tuokk6g.com
@@ -1872,6 +1873,7 @@
 +.b9jda4zig.com
 +.ba5la9ccq.com
 +.bagmarket.shop
++.baichuan-sdk.alicdn.com
 +.baichuan.baidu.com
 +.baidu1.cardbaobao.com
 +.baiducom.bj.bcebos.com
@@ -1908,10 +1910,12 @@
 +.bd1.yidu.cc
 +.bd1.zuimeitianqi.com
 +.bd888.qizuang.com
++.bdad.123pan.cn
 +.bdapi-id.ads.heytapmobi.com
 +.bdapi-in.ads.heytapmobi.com
 +.bdapi.ads.heytapmobi.com
 +.bdasd.chdbook.cn
++.bdcdncnc.inter.71edge.com
 +.bdcode.35d1.com
 +.bdcode.qinglue.com
 +.bdcode.youke.com
@@ -1957,7 +1961,6 @@
 +.bfshan.cn
 +.bgblsb5s6a.com
 +.bgbyvx.icu
-+.bgg.baidu.com
 +.bgverrhitahtfy.com
 +.bh3-sdk-os-static.hoyoverse.com
 +.bhaoea.cn
@@ -2038,6 +2041,7 @@
 +.br0vjqh7pe.com
 +.br4fr61y3p.com
 +.braised58.top
++.brandadsstatic.vivo.com.cn
 +.brandshow.58.com
 +.brb3mb25zg.com
 +.brc.aigrammar.net
@@ -2048,7 +2052,6 @@
 +.bro.flyme.cn
 +.browser-api-th.heytapmobile.com
 +.browser.vivo.com.cn
-+.browsercfg-drcn.cloud.dbankcloud.cn
 +.browserkernel.baidu.com
 +.browsertdidticket.m.qq.com
 +.brwhome.shop
@@ -2056,7 +2059,6 @@
 +.bsbaswq.cn
 +.bsccdn.net
 +.bslbpb.icu
-+.bsrv.qq.com
 +.bss.pandora.xiaomi.com
 +.bt1.patexplorer.com
 +.btfclfeqc9.com
@@ -2103,7 +2105,6 @@
 +.c-nfa.jd.com
 +.c.autohome.com.cn
 +.c.baidu.com
-+.c.gj.qq.com
 +.c.mse.360.cn
 +.c.nuhcpf.com
 +.c.qiandao.cn
@@ -2164,7 +2165,6 @@
 +.cbhzxctgm.com
 +.cbjg.cqnews.net
 +.cbjk6j85d.com
-+.cbjs.baidu.com
 +.cbqh4uqmzm.com
 +.cbxp9xqbnh.com
 +.cc.lbesec.com
@@ -2178,6 +2178,7 @@
 +.cczo7vq6dl.com
 +.cddp-track.aligames.com
 +.cdgtw3.guapaijia.com
++.cdn-ad.wtzw.com
 +.cdn-ads.oss-cn-shanghai.aliyuncs.com
 +.cdn-exp-sg-recommend.pt.xiaomi.com
 +.cdn-new-ad.wtzw.com
@@ -2185,10 +2186,12 @@
 +.cdn.7nsc.cn
 +.cdn.exp.xiaomi.com
 +.cdn.fds.api.xiaomi.com
++.cdn.iads.unitychina.cn
 +.cdn.kmalgo.com
 +.cdn.moji002.com
 +.cdn.tanx.com
 +.cdn.xianchengyou.com
++.cdn.ynuf.aliapp.org
 +.cdn2.moji002.com
 +.cdnjs.z-face.cn
 +.cdnlog.zhenai.com
@@ -2220,6 +2223,7 @@
 +.channel.m.163.com
 +.chaoku.oss-cn-chengdu.aliyuncs.com
 +.chat.quickcep.com
++.chat1.jd.com
 +.chavoads.com
 +.chemdraw.com.cn
 +.cherry.le.com
@@ -2227,7 +2231,6 @@
 +.china-hifi-audio.com
 +.chinaciaf.org
 +.chinesean.com
-+.chiq-cloud.com
 +.chixiatech.com
 +.cholor201015.cn
 +.chshcms.net
@@ -2252,7 +2255,6 @@
 +.cl1npfik45.com
 +.clarins.com.cn
 +.classic.39health.com
-+.click.aliexpress.com
 +.click.bes.baidu.com
 +.click.bokecc.com
 +.click.cheshi.com
@@ -2260,6 +2262,7 @@
 +.click.gamersky.com
 +.click.ganji.com
 +.click.lenovo.com
++.click.oneplus.cn
 +.click.qianqian.com
 +.click.tanx.com
 +.click1n.soufun.com
@@ -2327,7 +2330,6 @@
 +.cnsy8lwlyv.com
 +.cnuspider.yuanshen.com
 +.cnzz.cn
-+.cnzz.com
 +.co-album-api.vivoglobal.com
 +.co-cota.vivoglobal.com
 +.co-domaincfg.vivoglobal.com
@@ -2362,6 +2364,7 @@
 +.com052bin.com
 +.comm.app.autohome.com.cn
 +.commdata.v.qq.com
++.commercial.shouji.360.cn
 +.common-sentry-api.mihoyo.com
 +.commondata.oss-cn-hangzhou.aliyuncs.com
 +.compose99.com
@@ -2372,6 +2375,7 @@
 +.conf-in.dc.heytapmobi.com
 +.conf-sg.dc.heytapmobi.com
 +.config.ad.falconnet.app
++.config.chsmarttv.com
 +.config.cmpassport.com
 +.config1.cmpassport.com
 +.config2.cmpassport.com
@@ -2443,6 +2447,7 @@
 +.crash2.zhihu.com
 +.crasheye.cn
 +.crashlytics.163.com
++.crashlyticsreports-pa.googleapis.com
 +.crashsight-logs-1258344700.cos.ap-shanghai.myqcloud.com
 +.crashsight-logs-1319323203.cos.accelerate.myqcloud.com
 +.crashsight-us.iegcom.com
@@ -2575,6 +2580,7 @@
 +.data.ajo-stage.notifications.future.smart.com
 +.data.ajo-stage.srv.smart.com
 +.data.bilibili.com
++.data.chsmarttv.com
 +.data.dev-notifications.future.smart.com
 +.data.game.xiaomi.com
 +.data.hailuo.ai
@@ -2718,7 +2724,6 @@
 +.dns.weixin.qq.com
 +.dns.weixin.qq.com.cn
 +.dnyzbp.cn
-+.do-global.com
 +.do7gsv4xsf.com
 +.doglobal.net
 +.dogo.intel.cn
@@ -2733,13 +2738,16 @@
 +.dotcounter.douyutv.com
 +.dotserver.douyucdn.cn
 +.doubleclick.ctfile.com
++.doubleclick.net
 +.doumob.com
 +.dove.xueqiu.com
 +.down.nishuoa.com
 +.download.56.com
 +.download.bav.baidu.com
++.download.changhong.upgrade2.huan.tv
 +.download.grandcloud.cn
 +.download.sd.baidu.com
++.downloadxml.changhong.upgrade2.huan.tv
 +.downmini.kugou.com
 +.downmobile.kugou.com
 +.dp.im.weibo.cn
@@ -2815,6 +2823,7 @@
 +.dyn.wps.cn
 +.dynsrv.wps.cn
 +.dyp2p-ali.douyucdn.cn
++.dyp2p-hw.douyucdn.cn
 +.dytuj6zs26.com
 +.dz3tfc2m9.com
 +.dz6xqe19d2.com
@@ -2865,6 +2874,7 @@
 +.ec00t7oue1.com
 +.ec8pr7nny.com
 +.ecg21n9t8d.com
++.eclick.baidu.com
 +.ecma.bdimg.com
 +.ecmb.bdimg.com
 +.ecmc.bdimg.com
@@ -2891,6 +2901,7 @@
 +.ei6udchhys.com
 +.ei7buknu82.com
 +.eieuzc3cdi.com
++.eiv.baidu.com
 +.ej8f5vk381.com
 +.ejbwpkeu9.com
 +.ejiwvof.icu
@@ -3009,7 +3020,6 @@
 +.events-drru.op.dbankcloud.ru
 +.events-drru.op.hicloud.com
 +.events.baicizhan.com
-+.eventv1.leidong.rayenergytech.com
 +.evpxl9a8h.com
 +.evrmwlh0dl.com
 +.evycvuy.icu
@@ -3076,7 +3086,6 @@
 +.fc.gaizong.cn
 +.fclick.baidu.com
 +.fclksuxbae.icu
-+.fclog.baidu.com
 +.fco896oi39.com
 +.fcount-api.webapp.163.com
 +.fd6s5sa7ji.com
@@ -3158,7 +3167,6 @@
 +.fourier.taobao.com
 +.fp-it-acc.fengkongcloud.com
 +.fp-it-acc.portal101.cn
-+.fp-it.fengkongcloud.com
 +.fp-na-it-acc.fengkongcloud.com
 +.fp-sa-it-acc.fengkongcloud.com
 +.fp-sa-it.fengkongcloud.com
@@ -3256,6 +3264,7 @@
 +.galileotelemetry.tencent.com
 +.game-res.meizu.com
 +.game.51yund.com
++.game.loveota.com
 +.game.qidian.com
 +.game.res.meizu.com
 +.game.weibo.cn
@@ -3281,6 +3290,7 @@
 +.gcjg3ry7m.com
 +.gcvns12jp.com
 +.gdbegok47.com
++.gdfp.gifshow.com
 +.gdfzcez6q.com
 +.gdl.i9dhjx.ru
 +.gdt.qq.com
@@ -3299,6 +3309,7 @@
 +.geofence.sys.miui.com
 +.gepush.com
 +.gestrauss.shop
++.getui.cn
 +.getui.com
 +.getui.net
 +.gez1mlp2xy.com
@@ -3339,6 +3350,7 @@
 +.ggtp-1255424916.cos.ap-chengdu.myqcloud.com
 +.ggw.gusuwang.com
 +.ggw.watertu.com
++.ggx.cmvideo.cn
 +.ggxwb.miguvideo.com
 +.ghghgf.xuexiwa.com
 +.ghjyw4h23.com
@@ -3400,9 +3412,11 @@
 +.googleoptimize.com
 +.googlesyndication-cn.com
 +.googletagmanager-cn.com
++.googletagservices-cn.com
 +.googletraveladservices.com
 +.googlevads-cn.com
 +.goqix4lm5.com
++.gorgon.youdao.com
 +.gorituals.shop
 +.gosizeer.shop
 +.gostat.3g.cn
@@ -3436,7 +3450,7 @@
 +.grs-pub.platform.dbankcloud.ru
 +.grs.dbankcloud.asia
 +.grs.dbankcloud.cn
-+.grs.dbankcloud.com
++.grs.hicloud.com
 +.gslive.edm.globalsources.com
 +.gsmatch.edm.globalsources.com
 +.gsnlc.cn
@@ -3493,7 +3507,6 @@
 +.h-adashx.ut.ele.me
 +.h-adashx.ut.hzshudian.com
 +.h-adashx.ut.lazada.com
-+.h-adashx.ut.taobao.com
 +.h-adashx.ut.uc.cn
 +.h-adashx.ut.youku.com
 +.h-adashx4ae.ut.taobao.com
@@ -3537,6 +3550,7 @@
 +.haloapps.com
 +.halopaper.cn
 +.handbrake.es
++.hanlanad.com
 +.hao.360.cn
 +.haostat.qihoo.com
 +.haozhuangji.com
@@ -3614,11 +3628,9 @@
 +.hlj10090ip.com
 +.hlj10091ip.com
 +.hlog.bclugu.com
-+.hlog.bigda.com
 +.hlq07cj71c.com
 +.hlstlyy.com
 +.hly.com
-+.hm.baidu.com
 +.hm.cname.q3fa0.cn
 +.hm.e.shifen.com
 +.hmcdns.5zw6y.com
@@ -3644,6 +3656,7 @@
 +.hotrk0.com
 +.houotgk3m.com
 +.housedeal-eu.shop
++.houyi.kkmh.com
 +.hoverfly.winchdesign.cn
 +.hpd.baidu.com
 +.hpiekt.cn
@@ -3670,7 +3683,6 @@
 +.httpdns.alicdn.com
 +.httpdns.baidu.com
 +.httpdns.baidubce.com
-+.httpdns.bcelive.com
 +.httpdns.bilivideo.com
 +.httpdns.browser.miui.com
 +.httpdns.c.cdnhwc2.com
@@ -3685,6 +3697,7 @@
 +.httpdns.n.netease.com
 +.httpdns.n.shifen.com
 +.httpdns.ocloud.heytapmobi.com
++.httpdns.ocloud.oppomobile.com
 +.httpdns.platform.dbankcloud.cn
 +.httpdns.platform.dbankcloud.com
 +.httpdns.pro
@@ -3711,7 +3724,6 @@
 +.hubstat.sandai.net
 +.hugelog.fcbox.com
 +.hui.sohu.com
-+.huichuan.sm.cn
 +.huishenghuiying.com.cn
 +.hungfei.com
 +.huoche.com.cn
@@ -3720,7 +3732,6 @@
 +.huoying666.com
 +.hv7w3au49.com
 +.hw-p2p-pull.live-voip.com
-+.hw-p2p-pull.video-voip.com
 +.hw-p2p-v2.pull.yximgs.com
 +.hw-v2-web-player-tracker.biliapi.net
 +.hwa.his.huawei.com
@@ -3731,7 +3742,6 @@
 +.hxpfsdvfm.com
 +.hy.huangye88.com.cn
 +.hy.huangye88.net
-+.hybrid.miniapp.taobao.com
 +.hydra.alibaba.com
 +.hyfyuan.com
 +.hypers.com
@@ -3780,9 +3790,7 @@
 +.iadmat.nosdn.127.net
 +.iadmatapk.nosdn.127.net
 +.iadmatvideo.nosdn.127.net
-+.iadmusicmat.music.126.net
 +.iadmusicmatvideo.music.126.net
-+.iadsdk.apple.com
 +.iadsdk.apple.com.akadns.net
 +.iadsvbox2.com
 +.iap2e750o.com
@@ -3829,6 +3837,7 @@
 +.ifrus-in.coloros.com
 +.ifrus.coloros.com
 +.ifs.lazada.sg
++.ifs.tanx.com
 +.ifsau-eu.coloros.com
 +.ifsau-in.coloros.com
 +.ifsau.coloros.com
@@ -3850,6 +3859,7 @@
 +.im-x.jd.com
 +.im21ek6jt.com
 +.im25r8olb.com
++.image-ad.sm.cn
 +.image.cdn.pandora.xiaomi.com
 +.image.gentags.com
 +.image.yafytg.cn
@@ -3869,6 +3879,7 @@
 +.imageter.com
 +.imagiraffe.shop
 +.ime-ad-reporter.badambiz.com
++.img-c.heytapimage.com
 +.img-x.jd.com
 +.img.0279.net
 +.img.3sjt.com
@@ -4122,7 +4133,7 @@
 +.jpaasne.e.shifen.com
 +.jpg1.oss-cn-beijing.aliyuncs.com
 +.jpush.cn
-+.jpush.io
++.jpush.html5.qq.com
 +.jpushjd.m.jd.com
 +.jpushoa.com
 +.jq5ls14m0.com
@@ -4222,7 +4233,6 @@
 +.kbkb.bet
 +.kbr23k89xz.com
 +.kd5anwumy.com
-+.kde.qq.com
 +.kdewa111.familydoctor.com.cn
 +.kdiwpsdrk.com
 +.kduwvaq3dt.com
@@ -4255,7 +4265,6 @@
 +.kk51qd5l4.com
 +.kkh3e6ylwt.com
 +.kkpgv2.xunlei.com
-+.kl.67it.com
 +.klljo2cp63.com
 +.kls24qtvc.com
 +.klt2ojvew1.com
@@ -4283,7 +4292,6 @@
 +.kr1cbkoow.com
 +.krhi1dc7m.com
 +.krmxearc1.com
-+.ks-p2p-v2.pull.yximgs.com
 +.ks.pull.yximgs.com
 +.ksr6uu1mk.com
 +.kstj.baidu.com
@@ -4319,6 +4327,7 @@
 +.kwgvshdzl.com
 +.kwmsg.kuwo.cn
 +.kwn91x0jke.top
++.kwpush.kuwo.cn
 +.kxlogo.knet.cn
 +.ky595images.com
 +.kz-cota.vivoglobal.com
@@ -4424,12 +4433,11 @@
 +.linktrace.diningcity.cn
 +.list.z.qingting.fm
 +.listlessly1.top
-+.litchiads.com
 +.litslop.shop
 +.live-api.immomo.com
 +.live-ifs.tanx.com
++.liveats-vod.video.ptqy.gitv.tv
 +.livechat.nextop.com
-+.livemonitor.huan.tv
 +.livetech.shopee.co.id.txlivecdn.com
 +.livetech.shopee.com.br.tlivecdn.com
 +.livetech.shopee.com.br.txlivecdn.com
@@ -4449,6 +4457,7 @@
 +.lm.tv.sohu.com
 +.lm1.tuliu.com
 +.lm1.wkpcw.cn
++.lm10111.jtrincc.cn
 +.lm1o9ejjs.com
 +.lm4u6e80f.com
 +.lmbmr7zw3.com
@@ -4490,9 +4499,9 @@
 +.log-lf.snssdk.com
 +.log-lq.snssdk.com
 +.log-pub-hk.aoshitang.com
++.log-sdk.gifshow.com
 +.log-stats.weathercn.com
 +.log-upload-eur.mihoyo.com
-+.log-upload-os.hoyoverse.com
 +.log-upload-os.mihoyo.com
 +.log-upload-v6.mihoyo.com
 +.log-vip-ssl.xunlei.com
@@ -4505,6 +4514,8 @@
 +.log.aispeech.com
 +.log.al-hiwar.com
 +.log.apk.v-mate.mobi
++.log.appstore3.huan.tv
++.log.avlyun.com
 +.log.banjixiaoguanjia.com
 +.log.bitauto.com
 +.log.cece.com
@@ -4523,7 +4534,7 @@
 +.log.h5scene.com
 +.log.homestyler.com
 +.log.hunantv.com
-+.log.iflytek.com
++.log.ireader.com
 +.log.jd.com
 +.log.kookapp.cn
 +.log.liepin.com
@@ -4548,7 +4559,6 @@
 +.log.ssread.cn
 +.log.study.163.com
 +.log.talkie-ai.com
-+.log.tbs.qq.com
 +.log.tec73.com
 +.log.tititi.xyz
 +.log.tpns.gz2.tencent.com
@@ -4588,6 +4598,7 @@
 +.log0-normal-lf.toutiaoapi.com
 +.log0-normal-lq.toutiaoapi.com
 +.log1.17173.com
++.log1.cmpassport.com
 +.log1.wanmei.com
 +.log1.wtlogin.qq.com
 +.log2.51changdu.com
@@ -4642,7 +4653,6 @@
 +.logreport-global-dual.coolgcloud.com
 +.logreport-global-dual.coolhcloud.com
 +.logreport-global-dual.coolzcloud.com
-+.logs-bigdata.yeehaw.com.cn
 +.logs-eu.rebxgame.com
 +.logs-sg.rebxgame.com
 +.logs.4399dev.com
@@ -4670,13 +4680,11 @@
 +.logservice-rtm.agora.io
 +.logservice.agora.io
 +.logservice.dbankcloud.cn
-+.logservice.hicloud.com
 +.logservice1.dbankcloud.cn
 +.logssug.ucweb.com
 +.logstat.t.sfht.com
 +.logtake.weidian.com
 +.logupdate.avlyun.sec.miui.com
-+.logv2.ireader.com
 +.logwebs.kugou.com
 +.lomark.cn
 +.lomvmz5ze3.com
@@ -4701,7 +4709,6 @@
 +.luaqxb.rainso.com
 +.luciochen.cn
 +.ludashi.com
-+.luimg.baidu.com
 +.luping.net.cn
 +.luyouxia.net
 +.lv3f2bqnb.com
@@ -4783,7 +4790,6 @@
 +.marketing.alibaba.com
 +.mars.jd.com
 +.masdk.3g.qq.com
-+.masdkv6.3g.qq.com
 +.master.wap.dphub.sandai.net
 +.match.p4p.1688.com
 +.material.xl7.xunlei.com
@@ -4799,11 +4805,11 @@
 +.max-files.oupeng.com
 +.mazonniraq.com
 +.mazu.3g.qq.com
++.mazu.m.qq.com
 +.mazu.sec.miui.com
 +.mb.yidianzixun.com
 +.mbai.cn
 +.mbaobao.com
-+.mbdlog.iqiyi.com
 +.mbn6duism5.com
 +.mc.weather.com.cn
 +.mc0pagg4ao.com
@@ -4830,7 +4836,6 @@
 +.mediation.goog
 +.mediav.com
 +.medicine4.top
-+.medproad.com
 +.meihu56.cn
 +.meiqia.com
 +.meitubeauty.meitudata.com
@@ -4927,12 +4932,14 @@
 +.minigame5-normal-lq.zijieapi.com
 +.minisite.letv.com
 +.minor-api.mihoyo.com
++.mintegral.com
 +.mip37c9nf.com
 +.mipcache.bdstatic.com
 +.mipengine.baidu.com
 +.misc.api.snaptube.app
 +.misc.pandora.xiaomi.com
 +.mitsukiai-sentry.moondroplab.tech
++.miui-fxcse.avlyun.com
 +.mivideo.g.mi.com
 +.mixer.sina.cn
 +.mixinnet.cn
@@ -4967,6 +4974,8 @@
 +.moa-upload-online.coloros.com
 +.mob.com
 +.mobaders.com
++.mobads-logs.baidu.com
++.mobads.baidu.com
 +.mobaliyun.res.mgtv.com
 +.mobantong.oss-cn-hangzhou.aliyuncs.com
 +.mobappconfig.securities.eastmoney.com
@@ -4975,6 +4984,7 @@
 +.mobile-electronics.edm.globalsources.com
 +.mobile.appchina.com
 +.mobile.tradeshow.globalsources.com
++.mobilelog.kugou.com
 +.mobilem.360.cn
 +.mobilephonelocator.net
 +.mobisage.cn
@@ -4995,7 +5005,6 @@
 +.monitor-web.dotfashion.cn
 +.monitor.adxsenmeng.com
 +.monitor.qq.com
-+.monsetting.toutiao.com
 +.moodoo.com.cn
 +.moongor.com
 +.moquanad.com
@@ -5063,6 +5072,7 @@
 +.msud148.com
 +.msz3.destinia.cn
 +.mt1exxfnf.com
++.mtj.baidu.com
 +.mto.multiopen.cn
 +.mtrace.qq.com
 +.mtrace.ysp.cctv.cn
@@ -5222,7 +5232,6 @@
 +.noone.ren
 +.norma-external-collect.meizu.com
 +.notice.game.xiaomi.com
-+.notify.sec.miui.com
 +.notlwkjg8.com
 +.noyvyv.bosonshop.com
 +.npm-compare.com
@@ -5382,7 +5391,7 @@
 +.op1z5h5171.com
 +.opehs.tanx.com
 +.open-uc.cn
-+.open.kwaizt.com
++.open.kuaishouzt.com
 +.open.snssdk.com
 +.open.xueqiu.com
 +.openapi-news.meizu.com
@@ -5464,7 +5473,6 @@
 +.p2plive-ali.douyucdn.cn
 +.p2plive-ws.douyucdn.cn
 +.p2plog.douyucdn.cn
-+.p2pupgrade.gamedl.qq.com
 +.p3-ad-sign.byteimg.com
 +.p3-ad-sign.byteimg.com.queniusy.com
 +.p3-ad-sign.byteimg.com.w.kunluncan.com
@@ -5505,6 +5513,7 @@
 +.papa.edgeone.dev
 +.papi.look.360.cn
 +.partner.toutiao.com
++.partnerad.l.google.com
 +.partnermatic.com
 +.passagethruindia.com
 +.passport.acla.org.cn
@@ -5524,7 +5533,6 @@
 +.pc-util.gamersky.com
 +.pcapp-data-collect.youku.com
 +.pcd.autohome.com.cn
-+.pcdn.xmcdn.com
 +.pcfg.wps.cn
 +.pcm-img.zhls.qq.com
 +.pcmactivity.chinacloudsites.cn
@@ -5559,6 +5567,7 @@
 +.pfqwbqs.cn
 +.pg-ad-b1.nosdn.127.net
 +.pgapi.ksmobile.com
++.pgdt.gtimg.cn
 +.ph-log-emagzal.lazada.com
 +.phbyrmvjn.icu
 +.phpstat.cntcm.com.cn
@@ -5633,7 +5642,6 @@
 +.polaris5-normal-zb.zijieapi.com
 +.policy.jd.com
 +.policy.video.iqiyi.com
-+.policy.video.ptqy.gitv.tv
 +.polyfill-js.cn
 +.pomerastiqa.top
 +.pop.wioau.com
@@ -5673,6 +5681,7 @@
 +.projecta-common-1258344701.file.myqcloud.com
 +.prom.gome.com.cn
 +.promotion-en.xmeye.net
++.promotion-partner.kuaishou.com
 +.promotion-quicker.jftechsoft.com
 +.promotion.xmeye.net
 +.promotionad.nvcam.net
@@ -5917,7 +5926,6 @@
 +.reader.meizu.com
 +.reader.res.meizu.com
 +.readfragtel.info
-+.recommend-drcn.hms.dbankcloud.cn
 +.redirect.pandora.xiaomi.com
 +.redirect.simba.taobao.com
 +.referee.xiaohongshu.com
@@ -5942,7 +5950,6 @@
 +.report-us.agora.io
 +.report-us2.agora.io
 +.report.cdnpure.com
-+.report.dxunion.cn
 +.report.gamecenter.qq.com
 +.report.huoying.qq.com
 +.report.iciba.com
@@ -5959,7 +5966,6 @@
 +.report.syzs.qq.com
 +.report.tantanapp.com
 +.report.trade.weixin.qq.com
-+.report.tv.kohesport.qq.com
 +.report.uc.heytapmobi.com
 +.report.voovmeeting.com
 +.report2.iciba.com
@@ -6089,7 +6095,6 @@
 +.ru.video.intl.xiaomi.com
 +.rua50s4es8.com
 +.rui61.cn
-+.rum-openway.guance.com
 +.rumt-sg.com
 +.rumt-zh.com
 +.ruoky41k7a.com
@@ -6155,7 +6160,6 @@
 +.saad.ms.zhangyue.net
 +.sab5a4zz5.com
 +.safe.ucweb.com
-+.safebrowsing.urlsec.qq.com
 +.saitef.cn
 +.same.chinadaily.com.cn
 +.same.eastmoney.com
@@ -6167,10 +6171,8 @@
 +.sax.sina.cn
 +.sax.sina.com.cn
 +.saxn.sina.com.cn
-+.saxysec.com
 +.sbbd1.qulishi.com
 +.sbeacon.sina.com.cn
-+.sbird.xyz
 +.sc-report.tantanapp.com
 +.sc.shayugg.com
 +.sc.sonystyle.com.cn
@@ -6192,6 +6194,8 @@
 +.sdd.hi1718.com
 +.sdfp.snssdk.com
 +.sdhuawen.cn
++.sdk-ab-config.qquanquan.com
++.sdk-cache.video.ptqy.gitv.tv
 +.sdk-config.tanx.com
 +.sdk-log-inter.youdao.com
 +.sdk-log-upload-os.hoyoverse.com
@@ -6201,7 +6205,7 @@
 +.sdk-os-static.hoyoverse.com
 +.sdk-track.66mobi.com
 +.sdk.adhuanxiao.com
-+.sdk.hzzfcm.com
++.sdk.hzsanjiaomao.com
 +.sdk.loveota.net
 +.sdk.m.youku.com
 +.sdk.markmedia.com.cn
@@ -6212,18 +6216,22 @@
 +.sdkapiv2.bizport.cn
 +.sdkapp.mobile.sina.cn
 +.sdkclick.mobile.sina.cn
++.sdkconf.avlyun.com
++.sdkconfig.video.qq.com
 +.sdkinit.taobao.com
++.sdkoptedge.chinanetcenter.com
 +.sdksp.video.qq.com
 +.sdn.kugou.com
 +.se.rfvtgbyhn.com
 +.sea-log-rcv.vansound.com
 +.sea.net.edu.cn
 +.seal.globalsign.com
++.search.ixigua.com
 +.search3-search.ixigua.com
++.search5-search-hl.ixigua.com
 +.sec-cdn.static.xiaomi.net
 +.sec.video.qq.com
 +.secure.fhserve.com
-+.securemetrics.apple.com.cn
 +.security.browser.miui.com
 +.seed2.getsession.org
 +.seeder.igetget.com
@@ -6309,6 +6317,7 @@
 +.sentry.mehiya.com
 +.sentry.meitu-int.com
 +.sentry.monitoring.ugnas.com
++.sentry.music.163.com
 +.sentry.mydramawave.com
 +.sentry.myoas.net
 +.sentry.netease.com
@@ -6342,7 +6351,6 @@
 +.seordl.cn
 +.server.m.pp.cn
 +.serveraddr.service.kugou.com
-+.service.changhong.upgrade2.huan.tv
 +.servicecut.meizu.com
 +.servo-report.dvdfab.cn
 +.sestat.baidu.com
@@ -6386,7 +6394,6 @@
 +.sigma-agentlog-a11xxna.proxima.nie.easebar.com
 +.sigma-agentlog-mumusdk.proxima.nie.netease.com
 +.sigma-statistics-push.proxima.nie.easebar.com
-+.sigmob.com
 +.siguatv.cn
 +.silkroad.csdn.net
 +.simaba.m.taobao.com
@@ -6420,7 +6427,6 @@
 +.slz99md2o.com
 +.sm-tc.cn
 +.sm2ralisg.com
-+.smartad.10010.com
 +.smartcard.apps.coloros.com
 +.smetrics.abercrombie.cn
 +.smetrics.airasia.com
@@ -6468,7 +6474,6 @@
 +.sn0z9i4bax.com
 +.sngapm.qq.com
 +.snlyplsoli.com
-+.snowflake.qq.com
 +.sns-paopao.iqiyi.com
 +.so.auto999.cn
 +.so.sina.cn
@@ -6563,6 +6568,7 @@
 +.stat.browser.nearme.com.cn
 +.stat.ciph.chat
 +.stat.doc88.com
++.stat.dongqiudi.com
 +.stat.download.xunlei.com
 +.stat.duokanbox.com
 +.stat.fengniao.com
@@ -6603,6 +6609,7 @@
 +.stat2.pixpin.cn
 +.stat6.y.qq.com
 +.static-doubleclick-net.l.google.com
++.static-s.iqiyi.com
 +.static-ssp.yidianzixun.com
 +.static.app.m.letv.com
 +.static.fengkongcloud.com
@@ -6617,6 +6624,8 @@
 +.static.wjxcdn.com
 +.staticfile.net
 +.staticfile.org
++.statichf.shihuocdn.cn
++.statics.woozooo.com
 +.statis1.mama.cn
 +.statistic-overseas.yunxinfw.com
 +.statistic.cj.sina.cn
@@ -6665,7 +6674,6 @@
 +.stg-data-id.ads.heytapmobi.com
 +.stg-data-in.ads.heytapmobi.com
 +.stg-data-sg.ads.heytapmobi.com
-+.stg-data.ads.heytapmobi.com
 +.stg8.com
 +.stnetsdk.vivo.com.cn
 +.store.log.ksyun.com
@@ -6712,7 +6720,6 @@
 +.sxzl6x4k9p.com
 +.syb8jon4zb.com
 +.sydyqg.cn
-+.syh.zybang.com
 +.symaa.cn
 +.synacast.com
 +.syr66.com.cn
@@ -6726,6 +6733,7 @@
 +.szqwzosxn3.com
 +.sztd75fntp.com
 +.t-adx.52qumao.com
++.t-dsp.pinduoduo.com
 +.t-e.flyme.cn
 +.t-flow.flyme.cn
 +.t.airasia.com
@@ -6785,7 +6793,6 @@
 +.tapdb.com
 +.tapdb.net
 +.tapjoy.cn
-+.target.ads.jihuoniao.com
 +.target.akamai.com
 +.target.element14.cn
 +.target.nxp.com.cn
@@ -6857,9 +6864,11 @@
 +.tingyun.com
 +.tisszhb.cn
 +.tj.21ic.com
++.tj.b.qq.com
 +.tj.img4399.com
 +.tj.kugou.com
 +.tj.sosomp.com
++.tj.video.qq.com
 +.tj.youzanyun.com
 +.tjfskxz0t6.com
 +.tjfytech.com
@@ -6878,20 +6887,19 @@
 +.tls.dxsvr.com
 +.tlsgq.cn
 +.tmea116.oss-cn-beijing.aliyuncs.com
++.tmfmazu-wangka.m.qq.com
 +.tmfmazu.m.qq.com
 +.tnc0-aliec2.zijieapi.com
 +.tnc0-alisc1.zijieapi.com
-+.tnc0-bjlgy.zijieapi.com
 +.tnc3-aliec2.bytedance.com
 +.tnc3-aliec2.snssdk.com
 +.tnc3-aliec2.toutiaoapi.com
 +.tnc3-aliec2.zijieapi.com
 +.tnc3-alisc1.snssdk.com
-+.tnc3-alisc1.toutiaoapi.com
 +.tnc3-alisc1.zijieapi.com
 +.tnc3-alisc1.zijieapi.com.queniuyk.com
 +.tnc3-bjlgy.bytedance.com
-+.tnc3-bjlgy.toutiaoapi.com
++.tnc3-bjlgy.snssdk.com
 +.tnc3-bjlgy.zijieapi.com
 +.tnjvz.cn
 +.tns.simba.taobao.com
@@ -6927,6 +6935,7 @@
 +.tovppl.cn
 +.tp2p.kg.qq.com
 +.tp4d21qek.com
++.tpa-hcdn.iqiyi.com
 +.tpns.sgp.tencent.com
 +.tpns.tencent.com
 +.tpstelemetry.tencent.com
@@ -6961,12 +6970,14 @@
 +.trace.qq.com
 +.trace.seeyouyima.com
 +.trace.zhiyan.tencent-cloud.net
++.tracelog-debug.qquanquan.com
 +.track-ger.aqara.com
 +.track.58.com
 +.track.concur.cn
 +.track.easeus.com
 +.track.hujiang.com
 +.track.iegcom.com
++.track.lc.quark.cn
 +.track.lenovo.com.cn
 +.track.libii.cn
 +.track.mmsvc.io
@@ -6979,17 +6990,16 @@
 +.track.tomwx.net
 +.trackcommon.hujiang.com
 +.tracker-00.qvb.qcloud.com
++.tracker-prd.aldi.com.cn
 +.tracker.chat.bilibili.com
 +.tracker.citicsinfo.com
 +.tracker.dcdn.baidu.com
 +.tracker.fengkongcloud.com
-+.tracker.gitee.com
 +.tracker.kugou.com
 +.tracker.xiaomixiaoai.com
 +.trackercdnbj.kugou.com
 +.trackercollect.ddxq.mobi
 +.trackerfeed.ddxq.mobi
-+.tracking-adnet.vivo.com.cn
 +.tracking-data-drru.platform.hihonorcloud.com
 +.tracking-data.platform.hihonorcloud.com
 +.tracking.apptrackerlink.com
@@ -7048,7 +7058,6 @@
 +.tuhzjrr.cn
 +.tui.weibo.com
 +.tuia.cn
-+.tuiguang.meitu.com
 +.tuijian.baidu.com
 +.tumeite.cn
 +.tunion-api.m.taobao.com
@@ -7060,6 +7069,7 @@
 +.tvabqt.cn
 +.tvdpebx.cn
 +.tvepg.pandora.xiaomi.com
++.tvuser-ch.cedock.com
 +.tw6eg2vusa.com
 +.twa735xojg.com
 +.twdjn.cn
@@ -7077,7 +7087,6 @@
 +.txscn.cn
 +.ty.cn
 +.tyh.taobao.com
-+.tz.sec.xiaomi.com
 +.tzifhmvuju.com
 +.tzp61mplc.com
 +.u.dxsvr.com
@@ -7106,6 +7115,7 @@
 +.u8jlui323.com
 +.u8rnuky6e.com
 +.u90p9zk9r7.com
++.uapi.ads.heytapmobi.com
 +.ub1.job592.com
 +.ub6weu52p.com
 +.uba.huaweicloud.com
@@ -7196,8 +7206,6 @@
 +.umc.danuoyi.alicdn.com
 +.umdc.aliapp.org
 +.umeng.com
-+.umengacs.m.taobao.com
-+.umengjmacs.m.taobao.com
 +.umhjh9rwe.com
 +.umid.orion.meizu.com
 +.umiwi.com
@@ -7212,6 +7220,8 @@
 +.un-acs.youku.com
 +.un1.lawyernet.cn
 +.unified-ter-na.hismarttv.com
++.union-mlog.bigda.com
++.union-record.oss-cn-zhangjiakou.aliyuncs.com
 +.union.56.com
 +.union.6.cn
 +.union.baidu.cn
@@ -7234,10 +7244,8 @@
 +.up.wps.kingsoft.com
 +.up4.ucweb.com
 +.upc.flysleep.cn
-+.upc.zztfly.com
 +.upceshop.cn
 +.update.avlyun.sec.miui.com
-+.update.lejiao.tv
 +.update.mobile.kugou.com
 +.update.wps.cn
 +.updatecenter.qq.com
@@ -7302,12 +7310,14 @@
 +.uzt7ud70j1.com
 +.uzzf.com
 +.v-vay.com
++.v.110route.cn
 +.v.ad.xelements.cn
 +.v.miguvideo.com
 +.v0su9ogte.com
 +.v11-reading-ad.qznovelvod.com
 +.v13-reading-ad.qznovelvod.com
 +.v16.56.com
++.v2-api-channel-launcher.hismarttv.com
 +.v2.uyan.cc
 +.v26-reading-ad.qznovelvod.com
 +.v2bo21e4k.com
@@ -7388,6 +7398,7 @@
 +.video-ad.sm.cn
 +.video-api-gl.heytapmobile.com
 +.video-dsp.pddpic.com
++.video.dispatch.tc.qq.com
 +.video.kts.g.mi.com
 +.video.market.xiaomi.com
 +.video.upqzfile.com
@@ -7406,6 +7417,7 @@
 +.vle6r0hma.com
 +.vlgkotr.cn
 +.vlion.cn
++.vlive.qqvideo.tc.qq.com
 +.vlogerads.com
 +.vlrvrntcxjljnu.com
 +.vm1mmq2h1.com
@@ -7517,6 +7529,7 @@
 +.wde0a1qrm.com
 +.wdp5rczwlp.com
 +.wdrn97z1o.com
++.weather-community-drcn.weather.dbankcloud.cn
 +.web-analytics.huami.com
 +.web-beacon.starii-rover.com
 +.web-sentry.kurogame.net
@@ -7620,7 +7633,6 @@
 +.ws-p2p-v2.pull.yximgs.com
 +.ws-p2p.pull.yximgs.com
 +.ws.ksmobile.net
-+.ws.sj.qq.com
 +.ws2.cootekservice.com
 +.ws9jdpz802.com
 +.wsds.cn
@@ -7643,8 +7655,8 @@
 +.wv26d.cn
 +.wvepppysvo.com
 +.wvxi9jbnt.com
-+.wwads.cn
 +.wwavo59q3.com
++.www-google-analytics.l.google.com
 +.www-googletagmanager.l.google.com
 +.www.31d.net
 +.www.56.com
@@ -7675,13 +7687,13 @@
 +.www6.ns1.name
 +.wwyoqaf3g.com
 +.wx6hczwhh.com
++.wxa.wxs.qq.com
++.wxaintpcos.wxqcloud.qq.com.cn
 +.wxhawk.aoscdn.com
 +.wxikfd89f.com
 +.wxmini-log.hortorgames.com
 +.wxsmw.wxs.qq.com
-+.wxsnsad.tc.qq.com
-+.wxsnsdy.wxs.qq.com
-+.wxsnsdythumb.wxs.qq.com
++.wxsnsdy.tc.qq.com
 +.wxx776sxqk.com
 +.wxy9b202h.com
 +.wxztfkiga.com
@@ -7715,7 +7727,6 @@
 +.x8s007rgs.com
 +.x94pjnejo.com
 +.x9flqeptn.com
-+.xadsmartget.adgain.cn
 +.xajlxv.icu
 +.xazbts.com
 +.xbam7box6.com
@@ -7725,7 +7736,6 @@
 +.xc5r5huxrr.com
 +.xcafuqqbgb.icu
 +.xclikgrueb.com
-+.xcx.dcad01.com
 +.xda.xiaodutv.com
 +.xdcs-collector.ximalaya.com
 +.xdhrvr.icu
@@ -7778,6 +7788,7 @@
 +.xkverkik38.com
 +.xleemek84.com
 +.xlekg58lub.com
++.xlog.jd.com
 +.xlog.snssdk.com
 +.xls.go.sohu.com
 +.xlx2ddw4f.com
@@ -7914,7 +7925,7 @@
 +.yizj5fcwaj.com
 +.yjigiv1ic.com
 +.yjprlwskt.com
-+.yk-ssp-ad.cp31.ott.cibntv.net
++.ykad-data.cp31.ott.cibntv.net
 +.ykad-data.youku.com
 +.ykad-gateway.youku.com
 +.ykfqztvfj.com
@@ -7966,7 +7977,6 @@
 +.yt-adp.nosdn.127.net
 +.yt-adp.ws.126.net
 +.ytpfbbg6hl.com
-+.ytx-file.110route.cn
 +.yuedu.iqiyi.com
 +.yule.sohu.com
 +.yulveranok.com
@@ -8201,8 +8211,8 @@
 +.zzrcz.com
 +.zzz-log-upload-os.hoyoverse.com
 +.zzz-log-upload.mihoyo.com
+1-1ads.com
 101com.com
-1500020991.vodplayer.wxamedia.com
 1500022744.vodplayer.wxamedia.com
 1500026601.vodplayer.wxamedia.com
 180hits.de
@@ -8229,7 +8239,6 @@
 4info.com
 4jnzhl0d0.com
 50websads.com
-51.la
 518ad.com
 6sc.co
 777partner.com
@@ -8301,11 +8310,13 @@ actuallysnake.com
 acuityads.com
 acuityplatform.com
 acustomizedgift.com
+ad-api.4pyun.com
 ad-balancer.at
 ad-balancer.net
+ad-cdn.qingting.fm
+ad-cmp.hismarttv.com
 ad-cupid.com
 ad-delivery.net
-ad-files.4pyun.com
 ad-maven.com
 ad-pay.de
 ad-rotator.com
@@ -8335,6 +8346,7 @@ ad.bitmedia.io
 ad.bizo.com
 ad.bn.netease.com
 ad.bondage.com
+ad.cctv.com
 ad.centrum.cz
 ad.cgi.cz
 ad.cooks.com
@@ -8342,7 +8354,6 @@ ad.cyapi.cn
 ad.digitallook.com
 ad.dnoticias.pt
 ad.domainfactory.de
-ad.duoduo.link
 ad.exyws.org
 ad.grafika.cz
 ad.gt
@@ -8371,7 +8382,6 @@ ad.player.baidu.com
 ad.profiwin.de
 ad.prv.pl
 ad.reachlocal.com
-ad.shunchangzhixing.com
 ad.simgames.net
 ad.style
 ad.technoratimedia.com
@@ -8379,6 +8389,7 @@ ad.tv2.no
 ad.twinrdengine.com
 ad.universcine.com
 ad.usatoday.com
+ad.v3mh.com
 ad.virtual-nights.com
 ad.wavu.hu
 ad.weatherbug.com
@@ -8413,7 +8424,7 @@ adadvisor.net
 adalliance.io
 adap.tv
 adapt.tv
-adash-emas.cn-hangzhou.aliyuncs.com
+adashbc.ut.taobao.com
 adashx.m.taobao.com
 adbilty.me
 adblade.com
@@ -8421,6 +8432,7 @@ adblade.org
 adblockanalytics.com
 adbooth.net
 adbot.com
+adbox.sina.com.cn
 adbrite.com
 adbroker.de
 adbutler.com
@@ -8428,11 +8440,11 @@ adcannyads.com
 adcanvas.com
 adcash.com
 adcast.deviantart.com
+adcdn.tencentmusic.com
 adcel.co
 adcell.de
 adcenter.net
 adclick.com
-adclick.tencentmusic.com
 adclient1.tucows.com
 adcolony.com
 adcomplete.com
@@ -8441,7 +8453,6 @@ adcontent.gamespy.com
 adcovery.com
 adcycle.com
 add.newmedia.cz
-addata.jd.com
 addfreestats.com
 addme.com
 addressfriend.com
@@ -8455,7 +8466,6 @@ adexchangegate.com
 adexchangeprediction.com
 adexp.chinaliftoff.io
 adexp.liftoff.io
-adexpo.tencentmusic.com
 adexpose.com
 adext.inkclub.com
 adf.ly
@@ -8509,7 +8519,6 @@ adlegend.com
 adlightning.com
 adlink-api.huan.tv
 adlog.com.com
-adlog.vivo.com.cn
 adloox.com
 adlooxtracking.com
 adlure.net
@@ -8526,7 +8535,6 @@ admarketing.yahoo.net
 admarketplace.net
 admarvel.com
 admaster.cc
-admaster.com.cn
 admatchly.com
 adme2.click
 admedia.com
@@ -8573,9 +8581,9 @@ adrecover.com
 adrecreate.com
 adremedy.com
 adreporting.com
+adreq.vivo.com.cn
 adrevolver.com
 adriver.ru
-adrolays.de
 adrotate.de
 adrotic.girlonthenet.com
 adrta.com
@@ -8583,15 +8591,15 @@ ads-api.twitter.com
 ads-bilek.com
 ads-dev.pinterest.com
 ads-game-187f4.firebaseapp.com
-ads-img-al.xhscdn.com
-ads-img-bak.xhscdn.com
+ads-img-qc.xhscdn.com
 ads-img.mozilla.org
 ads-impressions.com
 ads-marketing-vivofs.vivo.com.cn
 ads-monitor.xyz
 ads-sdk-api.ranfenghd.com
 ads-twitter.com
-ads-video-qc.xhscdn.com
+ads-video-al.xhscdn.com
+ads-vp5.xhscdn.com
 ads.365.mk
 ads.5ci.lt
 ads.73dpi.com
@@ -8645,6 +8653,7 @@ ads.colombiaonline.com
 ads.com.com
 ads.comeon.com
 ads.creative-serving.com
+ads.cup.com.cn
 ads.cybersales.cz
 ads.dada.it
 ads.dailycamera.com
@@ -8656,6 +8665,7 @@ ads.devmates.com
 ads.digital-digest.com
 ads.digitalmedianet.com
 ads.digitalpoint.com
+ads.doit.com.cn
 ads.domeus.com
 ads.eagletribune.com
 ads.easy-forex.com
@@ -8689,7 +8699,6 @@ ads.gaming1.com
 ads.getlucky.com
 ads.gld.dk
 ads.gmodules.com
-ads.google.cn
 ads.goyk.com
 ads.gradfinder.com
 ads.grindinggears.com
@@ -8707,6 +8716,7 @@ ads.huan.tv
 ads.huantest.com
 ads.ibest.com.br
 ads.ibryte.com
+ads.icloseli.cn
 ads.icq.com
 ads.ign.com
 ads.imagistica.com
@@ -8715,7 +8725,6 @@ ads.independent.com.mt
 ads.infi.net
 ads.internic.co.il
 ads.ipowerweb.com
-ads.ishansong.com
 ads.itv.com
 ads.jewishfriendfinder.com
 ads.jobsite.co.uk
@@ -8799,6 +8808,7 @@ ads.saymedia.com
 ads.scifi.com
 ads.seniorfriendfinder.com
 ads.servebom.com
+ads.service.kugou.com
 ads.shizmoo.com
 ads.sift.co.uk
 ads.sjon.info
@@ -8853,7 +8863,6 @@ ads.yimg.com
 ads.yldmgrimg.net
 ads.youtube.com
 ads.yumenetworks.com
-ads.zhinengxiyifang.cn
 ads.zorvec.name
 ads1-adnow.com
 ads1.msn.com
@@ -8868,13 +8877,15 @@ ads2.xnet.cz
 ads2004.treiberupdate.de
 ads24h.net
 ads3-adnow.com
-ads3-normal-lf.zijieapi.com
+ads3-normal-hl.zijieapi.com
+ads3-normal-lq.zijieapi.com
 ads3-normal.zijieapi.com
 ads3.gamecity.net
 ads3.virtual-nights.com
 ads4.gamecity.net
 ads4.virtual-nights.com
 ads4homes.com
+ads5-normal-hl.zijieapi.com
 ads5-normal-lf.zijieapi.com
 ads5-normal-lq.zijieapi.com
 ads5.virtual-nights.com
@@ -8890,7 +8901,6 @@ adsbigo.com
 adsby.bidtheatre.com
 adsbydelema.com
 adscale.de
-adscdn.baidu.com
 adscholar.com
 adscience.nl
 adsco.re
@@ -8898,6 +8908,7 @@ adscpm.com
 adsdaq.com
 adsdk.vivo.com.cn
 adsdk.yandex.ru
+adse.wsa.ximalaya.com
 adsebs.ximalaya.com
 adsend.de
 adsense.google.cn
@@ -8959,15 +8970,12 @@ adserversolutions.com
 adserverxxl.de
 adservice.google.com.mt
 adservice.sigmob.cn
-adserviceretry.kugou.com
 adserving.unibet.com
 adservingfront.com
 adservrs.com
 adservrs.com.edgekey.net
 adsfac.net
-adsfile.bssdlbig.kugou.com
-adsfs-sdkconfig.heytapimage.com
-adsfs.oppomobile.com
+adsfs.heytapimage.com
 adshrink.it
 adside.com
 adsiduous.com
@@ -8975,13 +8983,13 @@ adskeeper.co.uk
 adskeeper.com
 adsklick.de
 adsmart.net
-adsmartget.datads.cn
 adsmartracker.com
 adsmetadata.startappservice.com
 adsmoloco.com
 adsnative.com
 adsoftware.com
 adsolut.in
+adsp.xunlei.com
 adspeed.net
 adspirit.de
 adsponse.de
@@ -8998,7 +9006,9 @@ adsrvr.org
 adstacks.in
 adstanding.com
 adstat.4u.pl
+adstat.izuiyou.com
 adstest.weather.com
+adstore-index-1252524079.file.myqcloud.com
 adstub.net
 adstudio-assets.scdn.co
 adsupply.com
@@ -9024,6 +9034,7 @@ adtng.com
 adtology.com
 adtoma.com
 adtrace.org
+adtrack.quark.cn
 adtrack.voicestar.com
 adtraction.com
 adtrade.net
@@ -9063,7 +9074,6 @@ advertserve.com
 advertwizard.com
 advice-ads.s3.amazonaws.com
 advideo.uimserv.net
-adview.com
 advisormedia.cz
 adviva.net
 advnt.com
@@ -9077,8 +9087,6 @@ adx-api.jinmo.tech
 adx-bj-req.anythinktech.com
 adx-bj.anythinktech.com
 adx-cn.anythinktech.com
-adx-drcn.op.dbankcloud.cn
-adx-open-service.youku.com
 adx-os.anythinktech.com
 adx-os.bridgeoos.com
 adx-strategy-api-cn.statisticslinks.com
@@ -9089,7 +9097,6 @@ adx.appsdk.com.cn
 adx.gayboy.at
 adx.sogaha.cn
 adxlog-adnet.vivo.com.cn
-adxlog.vivo.com.cn
 adxpansion.com
 adxpose.com
 adxserver.ad.cmvideo.cn
@@ -9158,7 +9165,7 @@ amidsttruly.com
 ampscamp.net
 amung.us
 an.facebook.com
-analysis.yozocloud.cn
+analysis.chatglm.cn
 analytics-api.samsunghealthcn.com
 analytics-fe.digital-cloud-prem.medallia.eu
 analytics-production.hapyak.com
@@ -9198,6 +9205,7 @@ analytics.xelondigital.com
 analytics.yahoo.com
 analyticsapi.happypancake.net
 analyticsengine.s3.amazonaws.com
+analyze.lemurbrowser.com
 ancientact.com
 androiddownload.net
 andrqd.play.aiseet.atianqi.com
@@ -9212,6 +9220,7 @@ ap.dongqiudi.com
 api-access.pangolin-sdk-toutiao.com
 api-access.pangolin-sdk-toutiao1.com
 api-access.pangolin-sdk-toutiao2.com
+api-access.pangolin-sdk-toutiao3.com
 api-access.pangolin-sdk-toutiao5.com
 api-ad-product.huxiu.com
 api-adservices.apple.com
@@ -9223,13 +9232,11 @@ api.anythinktech.com
 api.appmetrica.yandex.ru
 api.eu.amplitude.com
 api.fu.xcultur.com
-api.hzsanjiaomao.com
+api.installer.xiaomi.com
 api.intensifier.de
 api.intentiq.com
 api.iterable.com
-api.jietuhb.com
 api.kameleoon.com
-api.kingdata.ksyun.com
 api.lab.amplitude.com
 api.rudderlabs.com
 api.ssp.xcultur.com
@@ -9238,14 +9245,16 @@ api.swetrix.com
 api2.amplitude.com
 api5-normal-quic-lf.ixigua.com
 apiyd.my91app.com
+apmplus.volces.com
 apolloprogram.io
 app-analytics-v2.snapchat.com
 app-analytics.snapchat.com
+app-measurement.com
 app.pendo.io
 app2.salesmanago.pl
 appboycdn.com
-appcfg.v.qq.com
-applog.uc.cn
+applog.lc.quark.cn
+applog.zijieapi.com
 applovin.com
 appsflyer.com
 aps.hearstnp.com
@@ -9281,7 +9290,6 @@ atwola.com
 auctionads.com
 auctionads.net
 aud.pubmatic.com
-audid-api.taobao.com
 audience.media
 audience2media.com
 audienceinsights.com
@@ -9303,6 +9311,7 @@ ay.delivery
 ayads.co
 b-s.tercept.com
 b.videoamp.com
+b1-data.ads.heytapmobi.com
 b3.videoamp.com
 ba.afl.rakuten.co.jp
 backbeatmedia.com
@@ -9310,7 +9319,6 @@ backtension.com
 badjs.weixinbridge.com
 bagave.com
 bagsurprise.com
-baichuan-sdk.alicdn.com
 baichuan-sdk.taobao.com
 banik.redigy.cz
 banner.ambercoastcasino.com
@@ -9371,11 +9379,9 @@ bat.bing.net
 bbelements.com
 bbm-ad-stack-production.up.railway.app
 bbn.img.com.ua
-bdad.123pan.cn
 bdapi-ads.realmemobile.com
 bdapi-in-ads.realmemobile.com
 bdapi.ads.oppomobile.com
-bdcdncnc.inter.71edge.com
 beachfront.com
 beacon-api.aliyuncs.com
 beacon.gu-web.net
@@ -9400,6 +9406,7 @@ bestboundary.com
 bestbuy.7tiv.net
 bewilderedblade.com
 bfmio.com
+bgg.baidu.com
 bhcumsc.com
 bianxian.com
 bid.pubmatic.com
@@ -9467,7 +9474,6 @@ bpath.com
 bpu.samsungelectronics.com
 braincash.com
 brand-display.com
-brandadsstatic.vivo.com.cn
 brandreachsys.com
 brandybison.com
 braze.eu
@@ -9485,7 +9491,9 @@ browser-http-intake.logs.datadoghq.com
 browser-http-intake.logs.datadoghq.eu
 browser.events.data.msn.cn
 browser.events.data.msn.com
+browsercfg-drcn.cloud.dbankcloud.cn
 bs.yandex.ru
+bsrv.qq.com
 btglss.net
 btrll.com
 bttrack.com
@@ -9500,6 +9508,7 @@ c.apple.com
 c.bidtoolads.com
 c.bigmir.net
 c.evidon.com
+c.gj.qq.com
 c.kuaiduizuoye.com
 c.sayhi.360.cn
 c.trkn.it
@@ -9545,16 +9554,14 @@ cattlecommittee.com
 causecherry.com
 cautiouscredit.com
 cbanners.virtuagirlhd.com
-cbzxy.com
+cbjs.baidu.com
 ccc-x.jd.com
-cdn-ad.wtzw.com
 cdn.aiclk.com
 cdn.bannerflow.com
 cdn.branch.io
 cdn.chinaliftoff-creatives.io
 cdn.freshmarketer.com
 cdn.heapanalytics.com
-cdn.iads.unitychina.cn
 cdn.keywee.co
 cdn.liftoff-creatives.io
 cdn.mouseflow.com
@@ -9562,7 +9569,6 @@ cdn.onesignal.com
 cdn.scarabresearch.com
 cdn.segment.com
 cdn.smalk.ai
-cdn.ynuf.aliapp.org
 cdnondemand.org
 cedato.com
 celtra.com
@@ -9578,12 +9584,12 @@ chart.dk
 chartbeat.com
 chartbeat.net
 chartboost.com
-chat1.jd.com
 checkmyimp.com
 checkstat.nl
 cherriescare.com
 childlikecrowd.com
 chillingtofu.com
+chiq-cloud.com
 chitika.net
 chubbycreature.com
 citrusad.net
@@ -9598,6 +9604,7 @@ clck.ru
 clevernt.com
 click-v4.expclknb.com
 click.airmalta-mail.com
+click.aliexpress.com
 click.allkeyshop.com
 click.bkdpt.com
 click.cartsguru.io
@@ -9633,7 +9640,6 @@ click.mkt.grab.com
 click.news.vans.com
 click.nl.npr.org
 click.nvgaming.nvidia.com
-click.oneplus.cn
 click.redditmail.com
 click.uber.com
 click.v.visionlab.es
@@ -9649,6 +9655,7 @@ clickboothlnk.com
 clickbrokers.com
 clickcease.com
 clickdensity.com
+clickedyclick.com
 clickfuse.com
 clickhereforcellphones.com
 clickngo.top
@@ -9701,6 +9708,7 @@ cnomy.com
 cnt1.pocitadlo.cz
 cnvlink.com
 cny.yoyo.org
+cnzz.com
 coalmerchants.com
 code.etracker.com
 codeadnetwork.com
@@ -9713,7 +9721,6 @@ colonize.com
 colorfulpet.com
 coloroptimizer.com
 comfortablecheese.com
-commercial.shouji.360.cn
 commissionmonster.com
 communications.melitaltd.com
 compactbanner.com
@@ -9724,7 +9731,6 @@ conditionchange.com
 conductrics.com
 confiant-integrations.net
 confidencetalks.com
-config.chsmarttv.com
 connatix.com
 connectad.io
 connextra.com
@@ -9779,11 +9785,9 @@ cpu.samsungelectronics.com
 cpx.to
 cpxinteractive.com
 cqcounter.com
-crabbychin.com
 craktraffic.com
 crashchance.com
 crashlytics.com
-crashlyticsreports-pa.googleapis.com
 cratecamera.com
 crawlability.com
 crazyegg.com
@@ -9835,7 +9839,6 @@ dapper.net
 darngavel.com
 dash.kryon.one
 data.ads.oppomobile.com
-data.chsmarttv.com
 data.mistat.india.xiaomi.com
 data.mistat.rus.xiaomi.com
 data.mistat.xiaomi.com
@@ -9887,6 +9890,7 @@ dmtracker.com
 dmtracking.alibaba.com
 dmtracking2.alibaba.com
 dnsdelegation.io
+do-global.com
 dockdigestion.com
 dogcollarfavourbluff.com
 domaining.in
@@ -9897,11 +9901,8 @@ dotomi.com
 doubleclick-cn.net
 doubleclick.com
 doubleclick.de
-doubleclick.net
 doublepimp.com
 doubleverify.com
-download.changhong.upgrade2.huan.tv
-downloadxml.changhong.upgrade2.huan.tv
 dpbolvw.net
 dpu.samsungelectronics.com
 dq95d35.com
@@ -9913,7 +9914,6 @@ dstillery.com
 du-app.cn-hangzhou.log.aliyuncs.com
 dustyhammer.com
 dyntrk.com
-dyp2p-hw.douyucdn.cn
 e-eu.customeriomail.com
 e-m.fr
 e-planning.net
@@ -9928,7 +9928,6 @@ ebuzzing.com
 echoacloud.com
 ecircle-ag.com
 ecleneue.com
-eclick.baidu.com
 eclick.vn
 eclicks.deliveroo.com
 eclkspbn.com
@@ -9938,7 +9937,6 @@ edge.ads.twitch.tv
 edgexads.com
 ef-dongfeng.tanx.com
 eighthlayer.net
-eiv.baidu.com
 elasticchange.com
 elderlytown.com
 elitedollars.com
@@ -10004,6 +10002,7 @@ events-us.freshsuccess.com
 events.hotjar.io
 events.reddit.com
 events.redditmedia.com
+eventv1.leidong.rayenergytech.com
 everestads.net
 everesttech.net
 evergage.com
@@ -10055,6 +10054,7 @@ faultycanvas.com
 fave.co
 faxcoupons.com
 fc.webmasterpro.de
+fclog.baidu.com
 feedbackresearch.com
 feedjit.com
 feedmob.com
@@ -10096,6 +10096,7 @@ foresee.com
 forex-affiliate.net
 forkcdn.com
 fourlevelsgame.com
+fp-it.fengkongcloud.com
 fpctraffic.com
 fpjs.io
 fqtag.com
@@ -10142,13 +10143,11 @@ ga.clearbit.com
 gadsbee.com
 galaxien.com
 game-advertising-online.com
-game.loveota.com
 gamesites100.net
 gamesites200.com
 gammamaximum.com
 gaug.es
 gavvia.com
-gdfp.gifshow.com
 gearwom.de
 gemini.yahoo.com
 geo.digitalpoint.com
@@ -10159,8 +10158,6 @@ geovisite.com
 getclicky.com
 getintent.com
 getmyads.com
-getui.cn
-ggx.cmvideo.cn
 ggx01.miguvideo.com
 ggx03.miguvideo.com
 giddycoat.com
@@ -10192,10 +10189,8 @@ googleadservices-cn.com
 googleadservices.com
 googlesyndication.com
 googletagmanager.com
-googletagservices-cn.com
 googletagservices.com
 goqon.com
-gorgon.youdao.com
 gostats.com
 gothamads.com
 gotraffic.net
@@ -10210,7 +10205,7 @@ groovespacing.com
 grouchybrothers.com
 groundtruth.com
 growthrx.in
-grs.hicloud.com
+grs.dbankcloud.com
 gscontxt.net
 guardeddirection.com
 guardedschool.com
@@ -10219,6 +10214,7 @@ gunggo.com
 gvideo.qpic.cn
 gw5.push.mcp.weibo.cn
 gw6.push.mcp.weibo.cn
+h-adashx.ut.taobao.com
 h-bid.com
 h-trck.com
 h0.t.hubspotemail.net
@@ -10231,7 +10227,6 @@ hammerhearing.com
 hamsterspot.com
 handsomehose.com
 handyfireman.com
-hanlanad.com
 haplesshydrant.com
 harrenmedia.com
 harrenmedianetwork.com
@@ -10275,7 +10270,9 @@ hits.theguardian.com
 hits4me.com
 hitslink.com
 hittail.com
+hlog.bigda.com
 hlok.qertewrt.com
+hm.baidu.com
 hmma.baidu.com
 hocgeese.com
 hollowafterthought.com
@@ -10287,7 +10284,6 @@ hostedads.realitykings.com
 hotjar.com
 hotlog.ru
 hotrank.com.tw
-houyi.kkmh.com
 hoverowl.com
 hs-analytics.net
 hs-banner.com
@@ -10295,20 +10291,23 @@ hsadspixel.net
 hsleadflows.net
 hsn.uqhv.net
 htlbid.com
-httpdns.ocloud.oppomobile.com
+httpdns.bcelive.com
 httpool.com
 hubspotlinks.com
 hueads.com
 hueadsortb.com
 hueadsxml.com
 huichuan-mc.sm.cn
+huichuan.sm.cn
 huodong.ios.shouji.360.cn
 huodong.weibo.cn
 hurricanedigitalmedia.com
 hustlercoach.com
 hw-ot-ad.a.yximgs.com
+hw-p2p-pull.video-voip.com
 hw-p2p.pull.yximgs.com
 hwpub-s01-drcn.cloud.dbankcloud.cn
+hybrid.miniapp.taobao.com
 hydraconcept.com
 hydramedia.com
 hyperbanner.net
@@ -10322,7 +10321,9 @@ iad.anm.co.uk
 iad.apple.com
 iadctest.qwapi.com
 iadmoo.apple.com
+iadmusicmat.music.126.net
 iadnet.com
+iadsdk.apple.com
 ibillboard.com
 icptrack.com
 icywinter.com
@@ -10334,11 +10335,9 @@ ientrymail.com
 iesnare.com
 ifa.tube8live.com
 ifacelog.iqiyi.com
-ifs.tanx.com
 ilbanner.com
 ilead.itrack.it
 illustriousoatmeal.com
-image-ad.sm.cn
 image2.pubmatic.com
 image3.pubmatic.com
 image4.pubmatic.com
@@ -10346,7 +10345,6 @@ image6.pubmatic.com
 imagecash.net
 images-pw.secureserver.net
 images.outbrainimg.com
-img-c.heytapimage.com
 img.adnyg.com.w.kunlungr.com
 img.prohardver.hu
 imgpromo.easyrencontre.com
@@ -10427,7 +10425,7 @@ jdoqocy.com
 jinkads.de
 joetec.net
 joyoussurprise.com
-jpush.html5.qq.com
+jpush.io
 js-agent.newrelic.com
 js-api.otherlevels.com
 js-tags.otherlevels.com
@@ -10448,12 +10446,14 @@ k.iinfo.cz
 kameleoon.eu
 kanoodle.com
 kargo.com
+kde.qq.com
 kickoffo.site
 kindads.com
 kindlereunion.com
 kissmetrics.com
 kittentacos.com
 kittycatking.com
+kl.67it.com
 klclick.com
 klclick1.com
 kliks.nl
@@ -10469,12 +10469,12 @@ kost.tv
 kpu.samsungelectronics.com
 kraken.rambler.ru
 krxd.net
+ks-p2p-v2.pull.yximgs.com
 ks-p2p.pull.yximgs.com
 ks.ferlytc.com
 ktu.sv2.biz
 kueezrtb.com
 kvsadman.com
-kwpush.kuwo.cn
 l.ca.ovhcloud.com
 l1.britannica.com
 lakesecure.com
@@ -10558,13 +10558,14 @@ linksynergy.com
 linktarget.com
 linkvertise.com
 liquidad.narrowcastmedia.com
+litchiads.com
 litix.io
 live-api.hktvmall.com
 live.trmzum.com
 liveadexchanger.com
-liveats-vod.video.ptqy.gitv.tv
 liveintent.com
 livelylaugh.com
+livemonitor.huan.tv
 livep.l.aiseet.atianqi.com
 liverail.com
 lives.l.aiseet.atianqi.com
@@ -10574,7 +10575,6 @@ livewebbs2pcdn.msstatic.com
 livingsleet.com
 lizardslaugh.com
 lkqd.com
-lm10111.jtrincc.cn
 lnks.gd
 loading-cmp.hismarttv.com
 loading321.com
@@ -10587,35 +10587,36 @@ log-api.huxiu.com
 log-api.pangolin-sdk-toutiao.com
 log-auth.zztfly.com
 log-report.com
-log-sdk.gifshow.com
 log-sdk.ksapisrv.com
+log-upload-os.hoyoverse.com
 log-upload.mihoyo.com
 log-verify.dutils.com
 log-verify.hiaiabc.com
 log.amemv.com
-log.appstore3.huan.tv
-log.avlyun.com
 log.btopenworld.com
 log.byteoversea.com
 log.fc.yahoo.com
-log.ireader.com
+log.iflytek.com
 log.kuwo.cn
 log.logrocket.io
 log.pinterest.com
 log.popin.cc
 log.stat.kugou.com
+log.tbs.qq.com
 log.videocampaign.co
 log.zijieapi.com
-log1.cmpassport.com
 logbak.hicloud.com
 logger.snackly.co
 logrcv.aiclk.com
+logs-bigdata.yeehaw.com.cn
 logs.roku.com
 logs.spilgames.com
+logservice.hicloud.com
 logservice1.hicloud.com
 logsss.com
 logtj.kugou.com
 logua.com
+logv2.ireader.com
 look.djfiln.com
 look.ufinkln.com
 lookup.api.bsb.baidu.com
@@ -10626,6 +10627,7 @@ ls.hit.gemius.pl
 lucidmedia.com
 luckyorange.com
 ludicrousarch.com
+luimg.baidu.com
 lyricshook.com
 lytics.io
 lzjl.com
@@ -10668,6 +10670,7 @@ marketo.com
 marlowpillow.sjv.io
 marriedbelief.com
 mas.sector.sk
+masdkv6.3g.qq.com
 matchcraft.com
 matheranalytics.com
 mathtag.com
@@ -10677,7 +10680,7 @@ mautic.com
 max.i12.de
 maximiser.net
 maxonclick.com
-mazu.m.qq.com
+mbdlog.iqiyi.com
 mbs.megaroticlive.com
 mcdlks.com
 mcs-va.tiktok.com
@@ -10709,6 +10712,7 @@ mediatext.com
 mediavine.com
 mediavoice.com
 medleyads.com
+medproad.com
 medyanetads.com
 meetrics.net
 megacash.de
@@ -10749,11 +10753,9 @@ mineinvoice.com
 minewhat.com
 mini-prog-drm.vodplayvideo.net
 minibilling.com
-mintegral.com
 mintfunnel.co
 mission-pub.smart-tv.cn
 mittencattle.com
-miui-fxcse.avlyun.com
 mix2ads.com
 mixpanel.com
 mkto-ab410147.com
@@ -10771,9 +10773,7 @@ moartraffic.com
 moat.com
 moatads.com
 moatpixel.com
-mobads-logs.baidu.com
 mobads-pre-config.cdn.bcebos.com
-mobads.baidu.com
 mobclix.com
 mobfox.com
 mobile.da.mgtv.com
@@ -10781,7 +10781,6 @@ mobile.events.data.microsoft.com
 mobilead.kuwo.cn
 mobileanalytics.us-east-1.amazonaws.com
 mobilefuse.com
-mobilelog.kugou.com
 mobilelog.upqzfile.com
 modernpricing.com
 mon-va.byteoversea.com
@@ -10793,6 +10792,7 @@ monitor-ads-test.huan.tv
 monitor-uu.play.aiseet.atianqi.com
 monitor.music.qq.com
 monkeyapes.com
+monsetting.toutiao.com
 monsterpops.com
 mookie1.com
 mopub.com
@@ -10811,7 +10811,6 @@ ms4.applvn.com
 mssdk.volces.com
 mssdk.zijieapi.com
 mstrlytcs.com
-mtj.baidu.com
 mtrcs.samba.tv
 mtree.com
 mtrtb.com
@@ -10890,6 +10889,7 @@ nondescriptcrowd.com
 nondescriptnote.com
 nondescriptstocking.com
 notes-analytics-events.apple.com
+notify.sec.miui.com
 novem.pl
 nowaymail.com
 npttech.com
@@ -10954,7 +10954,7 @@ onlinestarten.net
 onscroll.com
 onthe.io
 opads.us
-open.kuaishouzt.com
+open.kwaizt.com
 open.oneplus.net
 openad.tf1.fr
 openad.travelnow.com
@@ -11009,6 +11009,7 @@ p1-lm.adkwai.com
 p2-lm.adkwai.com
 p2pchunk-table.douyucdn.cn
 p2pupdate.gamedl.qq.com
+p2pupgrade.gamedl.qq.com
 p3-lm.adkwai.com
 p66-ad.adkwai.com
 p7cloud.net
@@ -11031,7 +11032,6 @@ parsely.com
 parsimoniouspolice.com
 partner-ads.com
 partner.pelikan.cz
-partnerad.l.google.com
 partnerads.ysm.yahoo.com
 partnercash.de
 partnerhut.com
@@ -11048,6 +11048,7 @@ pbnet.ru
 pbterra.com
 pc-tc.s3-eu-west-1.amazonaws.com
 pcash.imlive.com
+pcdn.xmcdn.com
 pcdn.yximgs.com
 peep-auktion.de
 peer39.com
@@ -11062,7 +11063,6 @@ performancerevenues.com
 performancing.com
 permutive.com
 personagraph.com
-pgdt.gtimg.cn
 pgl.example.com
 pgl.example0101
 pglstatp-toutiao.com
@@ -11107,6 +11107,7 @@ poemprompt.com
 pointlessprofit.com
 pointroll.com
 pokkt.com
+policy.video.ptqy.gitv.tv
 polishedfolly.com
 polo.feathr.co
 pooinc-7dw.pages.dev
@@ -11161,7 +11162,6 @@ promobenef.com
 promos.bwin.it
 promos.fling.com
 promote.pair.com
-promotion-partner.kuaishou.com
 pronetadvertising.com
 propellerads.com
 propellerclick.com
@@ -11277,6 +11277,7 @@ rec5.visualwebsiteoptimizer.com
 recapture.io
 receptivereaction.com
 recmd-cmp.hismarttv.com
+recommend-drcn.hms.dbankcloud.cn
 record.bonniergaming.com
 record.mrwin.com
 redirectingat.com
@@ -11298,7 +11299,9 @@ report-2.appmetrica.webvisor.com
 report-partners.appmetrica.yandex.net
 report.ap.yandex-net.ru
 report.appmetrica.yandex.net
+report.dxunion.cn
 report.tencentmusic.com
+report.tv.kohesport.qq.com
 republika.onet.pl
 rescuerhino.com
 researchlog.dbresearch.com
@@ -11367,6 +11370,7 @@ ru4.com
 rubiconproject.com
 rum-http-intake.logs.datadoghq.com
 rum-http-intake.logs.datadoghq.eu
+rum-openway.guance.com
 rum.aliyuncs.com
 runads.com
 rundsp.com
@@ -11378,6 +11382,7 @@ s.uuidksinc.net
 s20dh7e9dh.com
 s2d6.com
 sabio.us
+safebrowsing.urlsec.qq.com
 safeoffers.pro
 sail-horizon.com
 samplesamba.com
@@ -11386,6 +11391,8 @@ samsungads.com
 sanalytics.disneyplus.com
 sanity-dataplane.rudderstack.com
 savoryorange.com
+saxysec.com
+sbird.xyz
 sbx.pagesjaunes.fr
 sc-analytics.appspot.com
 scambiobanner.aruba.it
@@ -11406,21 +11413,14 @@ screechingstocking.com
 screechingstove.com
 scrubswim.com
 scs.openspeech.cn
-sdk-ab-config.qquanquan.com
-sdk-cache.video.ptqy.gitv.tv
 sdk.ad.smaato.net
 sdk.cferw.com
-sdk.hzsanjiaomao.com
+sdk.hzzfcm.com
 sdk.mobads.adwangmai.com
 sdkapp.uve.weibo.com
-sdkconf.avlyun.com
 sdkconfig.play.aiseet.atianqi.com
-sdkconfig.video.qq.com
-sdkoptedge.chinanetcenter.com
 sdownload.stargame.com
 seadform.net
-search.ixigua.com
-search5-search-hl.ixigua.com
 search5-search.ixigua.com
 searchmarketing.com
 searchramp.com
@@ -11430,6 +11430,7 @@ secretspiders.com
 secure.webconnect.net
 securedopen-bp.com
 securemetrics.apple.com
+securemetrics.apple.com.cn
 securityannex.net
 sedoparking.com
 sedotracker.com
@@ -11438,7 +11439,6 @@ selectivesummer.com
 semasio.net
 sendmepixel.com
 sensors-log.dongqiudi.com
-sentry.music.163.com
 seraphichorizon.com
 serendipityecho.com
 serv0.com
@@ -11448,6 +11448,7 @@ servedby-buysellads.com
 servedbyadbutler.com
 servedbyopenx.com
 servethis.com
+service.changhong.upgrade2.huan.tv
 service.vmos.cn
 services.hearstmags.com
 session-replay.browser-intake-datadoghq.com
@@ -11478,6 +11479,7 @@ shrillspoon.com
 shxtrk.com
 sicksmash.com
 sidebar.angelfire.com
+sigmob.com
 signalayer.com
 signalszone.com
 sillyscrew.com
@@ -11509,6 +11511,7 @@ smart-data-systems.com
 smart-traffik.com
 smart-traffik.io
 smart4ads.com
+smartad.10010.com
 smartadserver.com
 smartclip.net
 smartlook.com
@@ -11533,6 +11536,7 @@ snapads.com
 snazzypoodle.com
 sngmta.qq.com
 snoobi.com
+snowflake.qq.com
 socialspark.com
 softclick.com.br
 soggysponge.com
@@ -11600,7 +11604,6 @@ starsmarter.com
 startapp.com
 stat-track.com
 stat.cliche.se
-stat.dongqiudi.com
 stat.dyna.ultraweb.hu
 stat.pl
 stat.webmedia.pl
@@ -11611,15 +11614,12 @@ stat24.com
 stat24.meta.ua
 statcounter.com
 statdynamic.com
-static-s.iqiyi.com
 static-tracking.klaviyo.com
 static.etracker.com
 static.fmpub.net
 static.itrack.it
 static.kameleoon.com
 staticads.btopenworld.com
-statichf.shihuocdn.cn
-statics.woozooo.com
 statistik-gallup.net
 statm.the-adult-company.com
 stats.blogger.com
@@ -11647,6 +11647,7 @@ steadfastsound.com
 steadfastsystem.com
 steelhouse.com
 steelhousemedia.com
+stg-data.ads.heytapmobi.com
 stickyadstv.com
 stiffgame.com
 stimulatingsneeze.com
@@ -11689,10 +11690,10 @@ swankysquare.com
 swingslip.com
 swordgoose.com
 syh-imp.cdnjtzy.com
+syh.zybang.com
 synctrack.io
 synonymoussticks.com
 systemssummit.com
-t-dsp.pinduoduo.com
 t.bawafx.com
 t.carta.com
 t.co
@@ -11730,7 +11731,6 @@ tagtic.cn
 tagtoo.com
 tailsweep.com
 tailsweep.se
-takethatad.com
 tamgrt.com
 tangibleteam.com
 tangyamount.com
@@ -11740,6 +11740,7 @@ tapinfluence.com
 tapjoy.com
 tappx.com
 targad.de
+target.ads.jihuoniao.com
 target.microsoft.com
 targeting.api.drift.com
 targeting.nzme.arcpublishing.com
@@ -11803,22 +11804,20 @@ tinybar.com
 tinybluewhale.com
 tinytendency.com
 tiresomethunder.com
-tj.b.qq.com
-tj.video.qq.com
 tk.anythinktech.com
 tk.statisticslinks.com
 tkbo.com
-tls.telemetry.swe.quicinc.com
 tlvmedia.com
 tm.br.de
 tmead.y.qq.com
 tmeadcomm.y.qq.com
-tmfmazu-wangka.m.qq.com
 tmfsdk.m.qq.com
 tmfsdktcpv4.m.qq.com
+tnc0-bjlgy.zijieapi.com
 tnc3-aliec1.toutiaoapi.com
 tnc3-alisc1.bytedance.com
-tnc3-bjlgy.snssdk.com
+tnc3-alisc1.toutiaoapi.com
+tnc3-bjlgy.toutiaoapi.com
 tnkexchange.com
 tns-counter.ru
 tobapplog.ctobsnssdk.com
@@ -11842,10 +11841,8 @@ topstats.com
 totemcash.com
 touchclarity.com
 tour.brazzers.com
-tpa-hcdn.iqiyi.com
 tracecontent.com
 tracelog-debug.aiclk.com
-tracelog-debug.qquanquan.com
 track-eu.customer.io
 track-na2.hubspot.com
 track.anchorfree.com
@@ -11856,7 +11853,6 @@ track.dws.com
 track.effiliation.com
 track.flexlinks.com
 track.flexlinkspro.com
-track.lc.quark.cn
 track.lettingaproperty.com
 track.mailalert.io
 track.mailerlite.com
@@ -11878,16 +11874,17 @@ track1.viewdeos.com
 trackalyzer.com
 trackedlink.net
 trackedweb.net
-tracker-prd.aldi.com.cn
 tracker.ai.xiaomi.com
 tracker.bannerflow.com
 tracker.cdnbye.com
 tracker.colatv88xb.cc
+tracker.gitee.com
 tracker.icerocket.com
 tracker.metricool.com
 tracker.mmdlv.it
 tracker.optin-lead.com
 tracker.samplicio.us
+tracking-adnet.vivo.com.cn
 tracking.adstrategysites.com
 tracking.casheddy.com
 tracking.cybertips.uk
@@ -11967,10 +11964,10 @@ tsa.webex.com
 tsyndicate.com
 tsyndicate.net
 tubemogul.com
+tuiguang.meitu.com
 tumbleicicle.com
 turboadv.com
 turn.com
-tvuser-ch.cedock.com
 twelvedawn.com
 twisty.net
 twittad.com
@@ -11980,8 +11977,8 @@ tx-p2p-v2.pull.yximgs.com
 tynt.com
 typicalteeth.com
 tyroo.com
+tz.sec.xiaomi.com
 uads.cc
-uapi.ads.heytapmobi.com
 uarating.com
 ucfunnel.com
 udc.yahoo.com
@@ -11997,6 +11994,8 @@ ulogs.umengcloud.com
 ultimateclixx.com
 ultramercial.com
 ultraoranges.com
+umengacs.m.taobao.com
+umengjmacs.m.taobao.com
 umini.shujupie.com
 unaccountablepie.com
 unarmedindustry.com
@@ -12005,8 +12004,6 @@ understoodocean.com
 undertone.com
 unidentifiedanalytics.web.app
 unifybots.com
-union-mlog.bigda.com
-union-record.oss-cn-zhangjiakou.aliyuncs.com
 unloadyourself.com
 unruly.co
 unrulymedia.com
@@ -12014,6 +12011,8 @@ untd.com
 unusualtitle.com
 unwieldyhealth.com
 unwieldyimpulse.com
+upc.zztfly.com
+update.lejiao.tv
 update0.aiclk.com
 upgradeyoga.com
 upu.samsungelectronics.com
@@ -12026,11 +12025,9 @@ userreplay.com
 usr-api.aiclk.com
 utils.mediageneral.net
 utl-1.com
-v.110route.cn
 v1-ad.video.yximgs.com
 v1adserver.com
 v2-ad.video.yximgs.com
-v2-api-channel-launcher.hismarttv.com
 v3-ad.video.yximgs.com
 valerie.forbes.com
 validclick.com
@@ -12055,7 +12052,6 @@ vibrantsundown.com
 vid.pubmatic.com
 vidcpm.com
 video-stats.video.google.com
-video.dispatch.tc.qq.com
 videoadex.com
 videoadstech.org
 videoegg.com
@@ -12071,7 +12067,6 @@ visitbox.de
 visual-pagerank.fr
 visualrevenue.com
 vivads.net
-vlive.qqvideo.tc.qq.com
 voicefive.com
 volasim.com
 volatilevessel.com
@@ -12094,7 +12089,6 @@ watson.telemetry.microsoft.com
 wdads.sx.atl.publicus.com
 wdfl.co
 weather-analytics-events.apple.com
-weather-community-drcn.weather.dbankcloud.cn
 web-stat.com
 web.informer.com
 web2.deja.com
@@ -12154,31 +12148,32 @@ worldrealize.com
 worldwide-cash.net
 worriednumber.com
 wowfunnow.com
+ws.sj.qq.com
 ws.tapjoyads.com
 wt-eu02.net
 wt.bankmillennium.pl
+wwads.cn
 www-banner.chat.ru
-www-google-analytics.l.google.com
 www.dnps.com
 www.kaplanindex.com
 www.photo-ads.co.uk
 www8.glam.com
 wwwpromoter.com
-wxa.wxs.qq.com
-wxaintpcos.wxqcloud.qq.com.cn
 wximg.wxs.qq.com
-wxsnsdy.tc.qq.com
-x-traceur.com
+wxsnsad.tc.qq.com
+wxsnsdy.wxs.qq.com
+wxsnsdythumb.wxs.qq.com
 x6.yakiuchi.com
 xad.com
+xadsmartget.adgain.cn
 xapads.com
 xchange.ro
+xcx.dcad01.com
 xdrig.com
 xertive.com
 xfreeservice.com
 xg4ken.com
 xiti.com
-xlog.jd.com
 xlviiirdr.com
 xlviirdr.com
 xml-v4.oceanfall.xyz
@@ -12206,13 +12201,14 @@ yieldmanager.net
 yieldmo.com
 yieldoptimizer.com
 yieldtraffic.com
-ykad-data.cp31.ott.cibntv.net
+yk-ssp-ad.cp31.ott.cibntv.net
 ymetrica1.com
 yoads.net
 yoggrt.com
 youcandrawanything.com
 youradexchange.com
 ypu.samsungelectronics.com
+ytx-file.110route.cn
 yumao.puata.info
 zangocash.com
 zanox-affiliate.de
